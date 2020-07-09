@@ -1,6 +1,6 @@
 Welcome to the katacoda wiki!
 
-This repository represents the capability of building entire application using katacoda - BDD.
+This repository represents the capability of building entire application using katacoda - BDD. The benefit is simple and huge, I install nothing on my local, so no "Ops" maintenance and development was 100% secure
 
 To begin: 
 1. Checkout this repo in any instance of katacoda instance
